@@ -1,0 +1,6 @@
+order_id,order_datetime,item_name,category,quantity,item_price,total_line_amount,payment_type,discount_amount,tax_amount
+ORD-1001,2024-01-15 12:05:00,Masala Dosa,Main,2,120,240,Card,0,12
+ORD-1002,2024-01-15 13:20:00,Filter Coffee,Beverage,1,60,60,Cash,0,3
+ORD-1003,2024-01-16 19:10:00,Paneer Butter Masala,Main,1,240,240,UPI,20,10
+ORD-1003,2024-01-16 19:10:00,Naan,Breads,2,40,80,UPI,0,4
+ORD-1004,2024-01-17 09:15:00,Idli,Main,3,50,150,Card,0,7.5
